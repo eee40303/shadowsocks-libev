@@ -51,7 +51,7 @@ BuildRequires:   systemd
 %{?project_desc}
 
 %prep
-%setup -q -n @NAME_VERSION@
+%setup -q -c -n @NAME_VERSION@
 
 %build
 ./autogen.sh
