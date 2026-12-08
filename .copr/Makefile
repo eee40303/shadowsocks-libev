@@ -16,6 +16,7 @@ deps:
 endif
 
 srpm: deps
+	dnf install -y python3 || yum install -y python3
 	git config --global --add safe.directory $(TOP_DIR)
 	git config --global --add safe.directory $(TOP_DIR)/libbloom
 	git config --global --add safe.directory $(TOP_DIR)/libcork
